@@ -87,6 +87,7 @@ return new class extends Migration
                 'active'     => true,
                 'sort_order' => 5,
                 'data'       => $defaultData,
+                'image_url'  => '',
                 'created_at' => now(),
                 'updated_at' => now(),
             ]);
