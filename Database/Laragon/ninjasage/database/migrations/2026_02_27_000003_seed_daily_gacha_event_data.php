@@ -96,6 +96,7 @@ return new class extends Migration
                 'active'     => true,
                 'sort_order' => 4,
                 'data'       => json_encode($this->defaultData()),
+                'image_url'  => '',
                 'created_at' => now(),
                 'updated_at' => now(),
             ]);
